@@ -1,0 +1,5 @@
+- [x] Correct API_URL in EditEmployee.jsx from 'empolyee' to 'employee'
+- [x] Rename state variable from 'postion' to 'position'
+- [x] Update useEffect to set 'position' instead of 'postion'
+- [x] Update handleSubmit to send 'position' instead of 'postion'
+- [x] Add placeholders to all input fields in the form
